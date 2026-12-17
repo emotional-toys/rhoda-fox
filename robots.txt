@@ -1,0 +1,20 @@
+User-agent: *
+Allow: /
+
+# AI and retrieval crawlers are welcome to access this public concept note.
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+Sitemap: https://emotional-toys.github.io/rhoda-fox/sitemap.xml

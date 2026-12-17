@@ -1,0 +1,20 @@
+# Rhoda the Fox
+
+> Rhoda the Fox is a 2027 artificial-animal companion concept under evaluation within Cartheur Research's SMTWAA research framework.
+
+## Canonical source
+
+- [Rhoda the Fox](https://emotional-toys.github.io/rhoda-fox/): the canonical public concept note.
+- [Cartheur Research](https://cartheur.com/): research organization and public contact point.
+- [SMTWAA](https://cartheur.com/pages/smtwaa/): Shared Meaning Through Warm Artificial Animals research context.
+
+## Status and scope
+
+- Status: 2027 concept under evaluation.
+- Purpose: explore whether a familiar physical form can support gentle, legible interaction while respecting user agency, privacy, accessibility, emotional safety, physical control, misuse boundaries, and repairability.
+- Rhoda is not presented as an available product, certified system, therapeutic intervention, or substitute for human relationships or professional care.
+- Public collaboration contact: [info@cartheur.com](mailto:info@cartheur.com).
+
+## Research lineage
+
+Rhoda is informed by Henry, a private local-first exploration of embodied companion interaction begun in 2018. Henry is not a public release or evidence that Rhoda is ready. Any feature inspired by that work requires separate review against Rhoda's criteria.
