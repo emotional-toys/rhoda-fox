@@ -14,4 +14,4 @@ The repository includes:
 - llms.txt and ai.txt for AI and retrieval-system context;
 - assets/ for site-local fonts and images.
 
-No build command is required.
+No build command is required. So easy.
